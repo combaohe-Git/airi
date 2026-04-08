@@ -34,7 +34,7 @@
     "@proj-airi/drizzle-orm-browser-migrator": "^0.1.6",
     "@proj-airi/server-schema": "workspace:*",
     "better-auth": "^1.4.19",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "drizzle-valibot": "catalog:",
     "hono": "catalog:",
     "injeca": "catalog:",

@@ -120,7 +120,7 @@
     "three": "^0.183.1",
     "unified": "^11.0.5",
     "unspeech": "catalog:xsai",
-    "uuid": "^13.0.0",
+    "uuid": "^14.0.0",
     "valibot": "^1.2.0",
     "vaul-vue": "^0.4.1",
     "vue": "catalog:",

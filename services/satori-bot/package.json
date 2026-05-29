@@ -34,7 +34,7 @@
     "es-toolkit": "^1.44.0",
     "nanoid": "^5.1.6",
     "valibot": "^1.2.0",
-    "ws": "^8.19.0"
+    "ws": "^8.20.1"
   },
   "devDependencies": {
     "@types/node": "^22.19.12",
